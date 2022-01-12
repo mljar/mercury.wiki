@@ -1,6 +1,8 @@
 
 You can find an example repository at [https://github.com/pplonski/mercury_demo_1](https://github.com/pplonski/mercury_demo_1).
 
+The Mercury deployed with example notebooks at [https://mercury-demo-1.herokuapp.com/](https://mercury-demo-1.herokuapp.com/).
+
 ## Please setup GitHub repository 
 
 Please set a GitHub repository for your project. Please do the below steps in your directory (that is a GitHub repository).
