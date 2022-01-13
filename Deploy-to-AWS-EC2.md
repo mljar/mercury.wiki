@@ -41,3 +41,26 @@ Please change directory to `mercury` and copy `.env.example` to `.env` file:
 cd mercury
 cp .env.example .env
 ```
+
+Please edit the `.env` file and recommended changes:
+- change `DJANGO_SUPERUSER_USERNAME` and `DJANGO_SUPERUSER_PASSWORD`
+- change `SECRET_KEY`
+- change `ALLOWED_HOSTS` to your AWS EC2 machine public IP
+- change `NOTEBOOKS_PATH` to point to your directory with notebooks
+
+## Start docker-compose
+
+You can start the Mercury with following command:
+
+```
+sudo docker-compose up --build -d
+```
+
+Please wait a while and you can open the browser with URL `http://your_public_IP` and you should see the Mercury app running. :)
+
+## Stop docker-compose
+
+To stop the service:
+```
+sudo docker-compose down
+```
