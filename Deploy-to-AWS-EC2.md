@@ -1,4 +1,4 @@
-I'm using AWS EC2 (t2.micro) with Ubuntu 20.04.
+I'm using AWS EC2 (t2.micro) with Ubuntu 20.04. During instance creation please remember to add a Rule for port 80 forwarding (HTTP).
 
 ## Install docker
 
