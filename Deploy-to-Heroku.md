@@ -57,7 +57,6 @@ You can see the Mercury running at `http://127.0.0.1:8000`.
 Please add the `.env` file in your main directory. The example content:
 
 ```
-DEBUG=True
 SERVE_STATIC=True
 ALLOWED_HOSTS=mercury-demo-1.herokuapp.com
 NOTEBOOKS="/app/*.ipynb"
@@ -68,7 +67,7 @@ Please set `ALLOWED_HOSTS` to your app address. In my case, it was `mercury-demo
 We need to set our environment variables in the Heroku dyno. We can do this by running the following command:
 
 ```
-heroku config:set DEBUG=True
+heroku config:set SERVE_STATIC=True
 ```
 
 This needs to be repeated for all variables. The alternative is to use the following command that will set all env variables from the `.env` file:
@@ -136,7 +135,6 @@ For better security please set your own SECRET_KEY in `.env` file and apply chan
 
 My example `.env` file:
 ```
-DEBUG=False
 SERVE_STATIC=False
 DJANGO_SUPERUSER_USERNAME=piotr
 DJANGO_SUPERUSER_PASSWORD=secret
