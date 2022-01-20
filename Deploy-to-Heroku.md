@@ -76,19 +76,15 @@ This needs to be repeated for all variables. The alternative is to use the follo
 heroku config:set $(cat .env | sed '/^$/d; /#[[:print:]]*$/d')
 ```
 
-## Additional packages
-
-We will need the last additional package: `gunicorn`. It will be used to serve Django endpoints. Please add `gunicorn` in your `requirements.txt`.
-
 ## Deploy to Heroku
 
 Before deployment, we will need to create `Procfile` that will tell Heroku how to run Mercury. It will have one line:
 
 ```
-web: mercury runworker & gunicorn mercury.server.wsgi --bind 0.0.0.0:$PORT --workers 2 --threads 4
+web: mercury runserver --runworker 0.0.0.0:$PORT
 ```
 
-In the `Procfile` we start the Mercury worker in the background and serve Django with gunicorn. Please add the `Profile` to the GitHub repository:
+In the `Procfile` we start the Mercury worker in the background and serve Django. Please add the `Procfile` to the GitHub repository:
 
 ```
 git add Procfile
