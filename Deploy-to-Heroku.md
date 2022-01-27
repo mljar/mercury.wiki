@@ -76,6 +76,8 @@ This needs to be repeated for all variables. The alternative is to use the follo
 heroku config:set $(cat .env | sed '/^$/d; /#[[:print:]]*$/d')
 ```
 
+:warning: :warning: :warning: **Please do not commit `.env` to your GitHub repository** :warning: :warning: :warning:
+
 ## Deploy to Heroku
 
 Before deployment, we will need to create `Procfile` that will tell Heroku how to run Mercury. It will have one line:
