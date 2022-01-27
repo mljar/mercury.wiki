@@ -59,7 +59,7 @@ Please add the `.env` file in your main directory. The example content:
 ```
 SERVE_STATIC=True
 ALLOWED_HOSTS=mercury-demo-1.herokuapp.com
-NOTEBOOKS="/app/*.ipynb"
+NOTEBOOKS=/app/*.ipynb
 ```
 
 Please set `ALLOWED_HOSTS` to your app address. In my case, it was `mercury-demo-1.herokuapp.com`. I set the `NOTEBOOKS` variable to point all `*ipynb` files in the project directory. The `/app/` directory is used because it is a path of notebooks after deploying to Heroku.
