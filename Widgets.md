@@ -99,7 +99,7 @@ params:
     src="https://raw.githubusercontent.com/mljar/visual-identity/main/mercury/mercury_range.png" width="35%" />
 </p>
 
-#### Select 
+### Select 
 
 Additional parameters:
 
