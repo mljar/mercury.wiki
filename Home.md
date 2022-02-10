@@ -1,4 +1,5 @@
 ## Docs
+- [YAML parameters](https://github.com/mljar/mercury/wiki/YAML-parameters)
 - [Widgets](https://github.com/mljar/mercury/wiki/Widgets)
 
 ## Deployment
