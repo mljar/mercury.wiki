@@ -1,15 +1,15 @@
 ## Define widget with YAML
 
-#### Widget name is a variable name
+### Widget name is a variable name
 Definition of the widget (in `params`) starts with the widget name. It will correspond to the variable in the code. The name should be a valid Python variable. 
 
-#### Widget input type
+### Widget input type
 The next thing is to select the input type. It can be: `text`, `slider`, `range`, `select`, `checkbox`, `numeric`, `file`. 
 
-#### Widget label
+### Widget label
 For each input we need to define a `label`. It will be a text displayed above (or near) the widget.
 
-#### Widget default value
+### Widget default value
 You can set a default widget by setting the `value`. The format of the `value` depends on the input type:
 
 - for `text` a `value` should be a string, example `value: example text`,
@@ -23,7 +23,9 @@ You can set a default widget by setting the `value`. The format of the `value` d
 
 The rest of the parameters depend on the widget input type.
 
-#### Text
+## Available widgets
+
+### Text
 
 Additional parameters:
 
@@ -48,7 +50,7 @@ params:
 </p>
 
 
-#### Slider
+### Slider
 
 Additional parameters:
 
@@ -73,7 +75,7 @@ params:
     src="https://raw.githubusercontent.com/mljar/visual-identity/main/mercury/mercury_slider.png" width="35%" />
 </p>
 
-#### Range
+### Range
 
 Additional parameters:
 
@@ -122,7 +124,7 @@ params:
     src="https://raw.githubusercontent.com/mljar/visual-identity/main/mercury/mercury_select.png" width="35%" />
 </p>
 
-#### Checkbox
+### Checkbox
 
 There are no additional parameters.
 
@@ -142,7 +144,7 @@ params:
     src="https://raw.githubusercontent.com/mljar/visual-identity/main/mercury/mercury_checkbox.png" width="35%" />
 </p>
 
-#### Numeric
+### Numeric
 
 Additional parameters:
 
@@ -167,7 +169,7 @@ params:
     src="https://raw.githubusercontent.com/mljar/visual-identity/main/mercury/mercury_numeric.png" width="35%" />
 </p>
 
-#### File
+### File
 
 Additional parameters:
 
@@ -189,7 +191,7 @@ params:
 
 The uploaded file name will be passed to the notebook as a string. The uploaded file will be copied to the same directory as the notebook. After notebook execution, the uploaded file will be removed.
 
-### Full example YAML
+## Full example YAML
 
 ```yaml
 ---
@@ -238,7 +240,7 @@ Widgets rendered from above YAML config:
 </p>
 
 
-### Use variables in the code
+## Use variables in the code
 
 To use variables in the code simply define the variable with the same name as the widget name. You can also assign the same value as defined in YAML. Please define all variables in one cell (it can be below the cell with YAML config).
 
